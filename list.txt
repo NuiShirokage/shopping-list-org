@@ -13,3 +13,4 @@ Banana
 Pizza
 Döner
 Sommerspritzer
+Salat
